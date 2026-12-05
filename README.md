@@ -10,7 +10,7 @@
 Projet réalisé dans le cadre du module **Machine Learning**, Licence Génie Digital et Intelligence Artificielle,
 **Faculté des Sciences et Techniques de Settat** (Université Hassan Iᵉʳ), année 2026/2027.
 
-<p align="center"><img src="figures/exemples.png" width="85%" alt="Exemples d'images du jeu Digits"></p>
+<p align="center"><img src="exemples.png" width="85%" alt="Exemples d'images du jeu Digits"></p>
 
 ---
 
@@ -32,8 +32,8 @@ Projet réalisé dans le cadre du module **Machine Learning**, Licence Génie Di
 - Les confusions principales (8 → 1, 9 → 7) sont les mêmes en supervisé et en non supervisé.
 - Pour le clustering, **la standardisation dégrade les résultats** : elle donne un poids énorme à des pixels de bord presque toujours vides.
 
-<p align="center"><img src="figures/confusion.png" width="100%" alt="Matrices de confusion"></p>
-<p align="center"><img src="figures/synthese.png" width="100%" alt="Synthèse des modèles"></p>
+<p align="center"><img src="confusion.png" width="100%" alt="Matrices de confusion"></p>
+<p align="center"><img src="synthese.png" width="100%" alt="Synthèse des modèles"></p>
 
 ---
 
@@ -41,19 +41,18 @@ Projet réalisé dans le cadre du module **Machine Learning**, Licence Génie Di
 
 ```
 Projet08-Reconnaissance-Chiffres-Manuscrits/
-├── README.md                  ← ce fichier
-├── requirements.txt           ← bibliothèques nécessaires
-├── TP1_TP2_Code.ipynb         ← exploration, prétraitement, création de digits_data.npz
-├── TP3_TP5_Code.ipynb         ← modèles supervisés, clustering, analyse
-├── digits_data.npz            ← données découpées et mises à l'échelle (produites par TP1–TP2)
-├── rapport/
-│   └── Rapport_Projet08_Digits.pdf
-└── figures/                   ← figures utilisées dans ce README
+├── README.md                     ← ce fichier
+├── requirements.txt              ← bibliothèques nécessaires
+├── TP1_TP2_Code.ipynb            ← exploration, prétraitement, création de digits_data.npz
+├── TP3_TP5_Code.ipynb            ← modèles supervisés, clustering, analyse (TP3, TP4, TP5)
+├── digits_data.npz               ← données découpées et mises à l'échelle (produites par TP1–TP2)
+├── Rapport_Projet08_Digits.pdf   ← rapport complet
+└── *.png                         ← figures utilisées dans ce README
 ```
 
 ## Démarche
 
-<p align="center"><img src="figures/pipeline.png" width="95%" alt="Protocole expérimental"></p>
+<p align="center"><img src="pipeline.png" width="95%" alt="Protocole expérimental"></p>
 
 1. **TP1 — Exploration** : dimensions, types, valeurs manquantes, doublons, équilibre des classes, distribution des pixels.
 2. **TP2 — Prétraitement** : découpage stratifié 80/20 (`random_state = 42`), `MinMaxScaler` ajusté **sur le train uniquement**, sauvegarde vérifiée dans `digits_data.npz`.
@@ -95,4 +94,4 @@ licence **CC BY 4.0**, DOI [10.24432/C50P49](https://doi.org/10.24432/C50P49). U
 - Breiman, L. (2001). *Random Forests*. Machine Learning, 45(1).
 - Ward, J. H. (1963). *Hierarchical grouping to optimize an objective function*. JASA, 58(301).
 
-La liste complète figure dans le rapport (`rapport/Rapport_Projet08_Digits.pdf`).
+La liste complète figure dans le rapport ([Rapport_Projet08_Digits.pdf](Rapport_Projet08_Digits.pdf)).
